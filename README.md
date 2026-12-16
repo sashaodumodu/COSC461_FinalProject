@@ -43,7 +43,7 @@ Performance of the Baseline vs Modified models across the 5 alteration experimen
 | Cropping | 0.764 | 0.242 |
 | Color Contrast | 0.781 | 0.222 |
 
-To summarize, for YOLO26n, the baseline model vastly outperformed the modified model overall. The baseline performed approximately 13.5% faster, with far greater precision across all experiments, except for one (pixelate). Overall, the image detection capabilities of YOLO26n decreased as more image alterations and model configurations were made. 
+To summarize, in our experiments with YOLO26n, the baseline model vastly outperformed the modified model overall. The baseline performed approximately 13.5% faster, with far greater precision across four experiments (clean, blur, cropping, contrast). Notably, only in one experiment (pixelation) did the modified variation outperform the baseline. In our findings, the efficiency, reliability, and detection accuracy of YOLO26n diminished as more image alterations and model configurations were made. Overall, we determined that changes in model accuracy primarily decreased the image detection capabilities and robustness of the YOLO26n object detection model.
 
 
 ## Device Specifications
