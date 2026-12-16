@@ -15,7 +15,15 @@ Text goes here.
 | FP Precision | 32-bit | 16-bit | Halved weight size 
 
 ## Experimental Design
-Text goes here.
+| Experiment | Description |
+| --- | --- |
+| Clean | Original images without transformations |
+| Pixelation | 4x downsampling followed by nearest-neighbor upsampling |
+| Blur | 9x9 Gaussian blur kernel |
+| Cropping | Random 80% width and height crop with adjusted bounding boxes |
+| Color Contrast | Reduced contrast using alpha=0.5 and beta=20 |
+
+A total of ten evaluation runs were conducted. Precision, recall, mAP@50, mAP@50–95, inference latency, and FPS were recorded to compare the performance and speed of both models.
 
 ## Results and Discussion
 Text goes here.
