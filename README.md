@@ -15,6 +15,7 @@ Text goes here.
 | FP Precision | 32-bit | 16-bit | Halved weight size 
 
 ## Experimental Design
+Both models were evaluated under five different image conditions using the PASCAL VOC 2007 test dataset. The image transformations were implemented using OpenCV.
 | Experiment | Description |
 | --- | --- |
 | Clean | Original images without transformations |
