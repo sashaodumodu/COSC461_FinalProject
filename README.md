@@ -1,7 +1,7 @@
 # COSC461_FinalProject
 
 ## Introduction
-Text goes here. 
+This project evaluates how different model configurations and image quality conditions affect the accuracy and robustness of YOLO26n, a lightweight object detection model. Using the PASCAL-C 2007 dataset, which contains annotated images across 20 object categories, we compare a baseline model (640-pixel resolution, FP32 precision) against a modified model (416-pixel resolution, FP16 precision). Images are evaluated under four visual transformations: pixelation, blur, cropping, and contrast adjustments, to examine how different conditions impact detection performance. Through these comparisons, the project aims to understand the tradeoffs between detection accuracy, robustness, and computational efficiency. 
 
 ## Model Comparison
 | Parameter | Baseline | Modified | Change |
