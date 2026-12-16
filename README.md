@@ -24,5 +24,5 @@ Text goes here.
 All experiments were done on a personal machine with the following hardware:
 | OS | CPU | GPU | RAM |
 |- |- |- |- | 
-| Ubuntu 24.04 LTS | Intel Core Ultra 7 | NVIDIA GeForce RTX 5060Ti (16GB VRAM) | 32 GB DDR4 | 
+| Ubuntu 24.04 LTS | Intel Core Ultra 7 | NVIDIA GeForce RTX 5060Ti (16GB VRAM) | 32 GB DDR5 | 
 
