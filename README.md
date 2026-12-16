@@ -27,7 +27,24 @@ Both models were evaluated under five different image conditions using the PASCA
 A total of ten evaluation runs were conducted. Precision, recall, mAP@50, mAP@50–95, inference latency, and FPS were recorded to compare the performance and speed of both models.
 
 ## Results and Discussion
-Text goes here.
+
+Comparison of speeds, in Average Inference Latency, for the two YOLO26n models: 
+| Model | Average Inference Latency (ms/image) |
+| --- | --- |
+| Baseline | 2.96 ms |
+| Modified | 3.36 ms|
+
+Performance of the Baseline vs Modified models across the 5 alteration experiments, in Mean Average Precision (mAP@50, mAP@50-95):
+| Experiment | Baseline_FP32_640 (mAP@50) | Modified_Fast_FP16_416 (mAP@50) | 
+| --- | --- | --- |
+| Clean | 0.795 | 0.251 |
+| Pixelation | 0.040 | 0.110 |
+| Blur | 0.648 | 0.162 |
+| Cropping | 0.764 | 0.242 |
+| Color Contrast | 0.781 | 0.222 |
+
+To summarize, for YOLO26n, the baseline model vastly outperformed the modified model overall. The baseline performed approximately 13.5% faster, with far greater precision across all experiments, except for one (pixelate). Overall, the image detection capabilities of YOLO26n decreased as more image alterations and model configurations were made. 
+
 
 ## Device Specifications
 All experiments were done on a personal machine with the following hardware:
